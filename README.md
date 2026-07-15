@@ -1,4 +1,4 @@
-![Beasty Base Banner](../../assets/beasty-base-banner.png)
+![Beasty Base Banner](../../../assets/beasty-base-banner.png)
 
 # Beasty Base
 

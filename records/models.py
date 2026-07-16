@@ -98,6 +98,10 @@ class AnimalAssets(models.Model):
         ('VIDEO', 'Video'),
         ('DOCUMENT', 'Document / Medical Record'),
     ]
+
+    class Meta:
+        verbose_name = "Animal Asset"
+        verbose_name_plural = "Animal assets"
     
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     animal = models.ForeignKey(Animal, on_delete=models.CASCADE, related_name="assets")

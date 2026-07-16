@@ -57,4 +57,30 @@ The development lifecycle of Beasty Base is divided into strategic milestones to
 
 ---
 
+## Local Development Quickstart
+
+### 1. Spin up the Database (macOS Homebrew)
+# Start the Postgres service
+brew services start postgresql@14
+# Stop the Postgres service (when done for the night)
+brew services stop postgresql@14
+
+### 2. Activate the Backend Virtual Environment
+# Navigate to backend
+cd beasty-base-backend
+# Activate virtual environment
+source venv/bin/activate
+# Deactivate virtual environment
+deactivate
+
+# Start Django local server
+python manage.py runserver
+
+## SuperUser Details:
+username - christopherj
+email - christopherbjones1987@gmail.com
+password - christopher_j_developer_4
+
+---
+
 *The greatness of a nation and its moral progress can be judged by the way its animals are treated.*

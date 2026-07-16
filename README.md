@@ -33,7 +33,7 @@ The development lifecycle of Beasty Base is divided into strategic milestones to
 - [X] Establish local monorepo directory tree and isolate child microservices.
 - [X] Set up Python virtual environment and establish core Django framework modules.
 - [X] Secure remote Git submodules and sync version control pipelines with GitHub.
-- [ ] Write explicit Django database models mapping out relational tables (Organizations, Animals, AnimalPhotos/Assets, Users).
+- [X] Write explicit Django database models mapping out relational tables (Organizations, Animals, AnimalPhotos/Assets, Users).
 - [ ] Connect the local engine to a local PostreSQL instance.
 - [ ] Pre-populate globale database registers (standardized species and breeds).
 - [ ] Populate initial client data manually using the robust, native Django Admin utility.
